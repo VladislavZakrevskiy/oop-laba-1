@@ -14,4 +14,4 @@
  */
 int box_capacity(double length_feet, double width_feet, double height_feet);
 
-#endif // BOX_CAPACITY_H
+#endif 
